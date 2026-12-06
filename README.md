@@ -25,10 +25,10 @@ Ingeniera en Sistemas Computacionales por el Instituto Tecnológico de Tijuana.
 
 ## 🛠️ Tecnologías
 
-**Front-End:** React · React Native · TypeScript · JavaScript · Redux Toolkit · React Query · Ant Design · Tailwind CSS · Vite
-**Back-End:** .NET 8 · C# · Node.js · Express · Spring Boot · Laravel · APIs REST · WebSockets
-**Bases de datos:** PostgreSQL · SQL Server · MySQL · MongoDB · SQLite
-**DevOps:** AWS · Docker · Linux · PM2 · Git
+**Front-End:** React · React Native · TypeScript · JavaScript · Redux Toolkit · React Query · Ant Design · Tailwind CSS · Vite  
+**Back-End:** .NET 8 · C# · Node.js · Express · Spring Boot · Laravel · APIs REST · WebSockets  
+**Bases de datos:** PostgreSQL · SQL Server · MySQL · MongoDB · SQLite  
+**DevOps:** AWS · Docker · Linux · PM2 · Git  
 **Testing:** Jest · Supertest · Playwright · Postman
 
 ## 🚀 Proyectos destacados
