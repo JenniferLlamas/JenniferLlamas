@@ -1,8 +1,8 @@
 # Jennifer Llamas
 
-Full Stack Developer en Tijuana, México. Más de 7 años desarrollando software empresarial: ERP, CRM, cotizaciones, pagos y aplicaciones móviles.
+**Ingeniera en Sistemas Computacionales | Full Stack Developer**
 
-Ingeniera en Sistemas Computacionales, Instituto Tecnológico de Tijuana.
+Más de 7 años desarrollando software empresarial: ERP, CRM, cotizaciones, pagos y aplicaciones móviles. Tijuana, México.
 
 [LinkedIn](https://www.linkedin.com/in/isc-jennifer-llamas/) · [isc.jennifer.llamas@gmail.com](mailto:isc.jennifer.llamas@gmail.com)
 
@@ -34,3 +34,8 @@ Ingeniera en Sistemas Computacionales, Instituto Tecnológico de Tijuana.
 - [radiock](https://github.com/JenniferLlamas/radiock): sitio web para un colectivo de eventos musicales en Tijuana.
 - [gapsi-test-frontend](https://github.com/JenniferLlamas/gapsi-test-frontend): frontend en React para prueba técnica.
 - [stp_fake](https://github.com/JenniferLlamas/stp_fake): simulador de peticiones a STP en JavaScript.
+
+## Formación
+
+- Ingeniería en Sistemas Computacionales, Instituto Tecnológico de Tijuana (2020)
+- Técnico en Programación de Software, CECyTE (2015)
