@@ -28,12 +28,16 @@ Más de 7 años desarrollando software empresarial: ERP, CRM, cotizaciones, pago
 - **DevOps:** AWS, Docker, Linux, PM2, Git
 - **Testing:** Jest, Supertest, Playwright, Postman
 
-## Proyectos
+## Proyectos profesionales
 
+- [radiock](https://github.com/JenniferLlamas/radiock): sitio web para un colectivo de eventos musicales independientes en Tijuana.
+- [oblivion](https://github.com/JenniferLlamas/oblivion): sitio web oficial de Oblivion, banda de rock de Tijuana.
 - [generador-boletos](https://github.com/JenniferLlamas/generador-boletos): aplicación de escritorio en Python que genera boletos con folio único y PDF para imprimir.
-- [radiock](https://github.com/JenniferLlamas/radiock): sitio web para un colectivo de eventos musicales en Tijuana.
-- [gapsi-test-frontend](https://github.com/JenniferLlamas/gapsi-test-frontend): frontend en React para prueba técnica.
-- [stp_fake](https://github.com/JenniferLlamas/stp_fake): simulador de peticiones a STP en JavaScript.
+
+## Proyectos académicos
+
+- [BigData](https://github.com/JenniferLlamas/BigData): algoritmos de clasificación y estadística básica con Spark en Scala.
+- [BD_EXPO](https://github.com/JenniferLlamas/BD_EXPO): clasificador SVM lineal con Spark MLlib en Scala.
 
 ## Formación
 
